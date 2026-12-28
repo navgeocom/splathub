@@ -1,0 +1,22 @@
+[SplatHub](../../README.md) / Videos · [Русский](../ru/videos.md)
+
+# SplatHub in ten short videos
+
+Select a thumbnail or title to open the MP4. If GitHub does not display a player, choose **Download raw file**. The videos are silent, with Russian captions. Durations are rounded to the nearest second.
+
+| Video | What to look for |
+| --- | --- |
+| [<img src="../../media/design-vs-built.webp" width="260" alt="Design and as-built conditions">](../../media/design-vs-built.mp4) | [**Design and as-built conditions**](../../media/design-vs-built.mp4) · 0:26<br>Align an IFC model with a 3DGS scan and compare partition walls and overhead ducts. |
+| [<img src="../../media/construction-control.webp" width="260" alt="Construction checks">](../../media/construction-control.mp4) | [**Construction checks**](../../media/construction-control.mp4) · 0:38<br>See how a colour map highlights walls for review. The weekly chart at the end is a design concept using sample data. |
+| [<img src="../../media/measurements.webp" width="260" alt="Measurements">](../../media/measurements.mp4) | [**Measurements**](../../media/measurements.mp4) · 0:19<br>Check column spacing, height and floor area in the scan. |
+| [<img src="../../media/sections.webp" width="260" alt="Sections">](../../media/sections.mp4) | [**Sections**](../../media/sections.mp4) · 0:32<br>Cut below the ceiling and narrow the view to the part of the floor you need. |
+| [<img src="../../media/bim-elements.webp" width="260" alt="BIM elements">](../../media/bim-elements.mp4) | [**BIM elements**](../../media/bim-elements.mp4) · 0:28<br>Find a door in the model and read its properties. The clip uses Autodesk’s GateHouse sample. |
+| [<img src="../../media/overview.webp" width="260" alt="Floor overview">](../../media/overview.mp4) | [**Floor overview**](../../media/overview.mp4) · 0:07<br>A short excerpt from the camera flight starting at the stairs. |
+| [<img src="../../media/walk.webp" width="260" alt="Site walkthrough">](../../media/walk.mp4) | [**Site walkthrough**](../../media/walk.mp4) · 0:20<br>Use the avatar and map to navigate the building. |
+| [<img src="../../media/views.webp" width="260" alt="Saved views and camera flight">](../../media/views.mp4) | [**Saved views and camera flight**](../../media/views.mp4) · 0:31<br>Choose viewpoints and transition times for an MP4 flythrough. |
+| [<img src="../../media/statistics.webp" width="260" alt="Usage statistics">](../../media/statistics.mp4) | [**Usage statistics**](../../media/statistics.mp4) · 0:26<br>Read daily viewing activity on a chart with sample data. |
+| [<img src="../../media/air-gap.webp" width="260" alt="Air-gapped network">](../../media/air-gap.mp4) | [**Air-gapped network**](../../media/air-gap.mp4) · 0:35<br>See how teams access prepared scenes in a browser on the organization’s own network. |
+
+[GateHouse licence](../../media/GateHouse-LICENSE.txt) applies to the Autodesk sample. Available SplatHub tools depend on your configuration and permissions.
+
+[User guide](guide.md) · [Features](features.md)
