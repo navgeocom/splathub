@@ -120,7 +120,7 @@ Save manual adjustments with **Save registration to project** («Сохрани�
 
 **Construction review** («Стройконтроль») **is in beta.** Platform administrators run checks and record acceptance decisions. When a saved result is available via a shared link, viewers can explore **Deviations** («Отклонения») and **Coverage** («Совпадение»). The maps have different [colour scales](features.md).
 
-1. Wait for the LCC or LCC2 scan and registered BIM layers to load. Leave only the required layers visible. In **Construction review**, check the scope and eligible elements, including walls, columns, slabs and beams.
+1. Wait for the scan and BIM layers to load. Keep only the layers you need visible and check that each one aligns with the scan. In **Construction review**, check the scope and eligible elements, including walls, columns, slabs and beams.
 2. Set the tolerance in centimetres and select **Compare with scan** («Сравнить со сканом»). A tolerance changed after a run applies to the next check. Repeat the check after changing registration.
 3. On the **Deviations** map, colour indicates the largest amount beyond tolerance across measured faces. Enable **Deviations only** («Только отклонения») and select a row in the possible deviations list. Compare the face offset with the tolerance and examine the face in the scan.
 4. On **Coverage**, read the fraction of surface cells within tolerance on the best-matching side. Gaps in the scan lower this value too. When data is sparse, check neighbouring surfaces and registration. Colour alone cannot establish that an element is missing or defective.

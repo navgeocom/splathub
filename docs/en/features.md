@@ -66,9 +66,10 @@ Gaps in the scan can lower the match percentage. Where elements are close togeth
 - Public sharing allows viewing without an account. To share a comparison publicly, enable public access for both scans.
 - Record a flythrough along camera keyframes as an MP4 in 16:9, 1:1 or 9:16. Full HD recording is also available. Display an organization logo in the viewer or on the avatar.
 
-## Uploads, storage and access
+## Uploads and access
 
-- **[File formats](formats.md).** Upload LCC and LCC2 folders, convert compatible PLY and SOG splat files to LCC2 and add GLB layers. IFC, RVT, NWD and NWC support depends on the available conversion services.
+- **[Scan formats](formats.md).** Select a PLY or SOG file containing Gaussian splats, or an LCC or LCC2 project folder. Include SPZ files in their original LCC2 folder.
+- **BIM layers.** Add a GLB model. Support for IFC, RVT, NWD and NWC uploads depends on your project settings.
 - **Project files.** Drag and drop folders, resume interrupted uploads and download original files individually or as an archive with the appropriate permissions.
 - **Team access.** Group scans by site, building and floor. Assign team members and manage viewing and editing rights. Organization administrators can review storage use, error logs and email logs.
 - **Deployment options.** Use the cloud service or run SplatHub on your own servers, including in an air-gapped network. Feature availability and corporate sign-in options depend on the configuration.

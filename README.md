@@ -1,8 +1,10 @@
 # SplatHub
 
-**English** · [Русский](README.ru.md) · [splathub.ru](https://splathub.ru) · [User guide](docs/en/guide.md) · [10 short videos](docs/en/videos.md)
+**English** · [Русский](README.ru.md) · [splathub.ru](https://splathub.ru) · [User guide](docs/en/guide.md) · [Video library](docs/en/videos.md)
 
 SplatHub is a browser-based 3D Gaussian Splatting (3DGS) viewer for construction and engineering teams. Walk through a captured site, measure a clearance, compare a scan with a BIM model and send a colleague a link to the exact viewpoint.
+
+SplatHub opens **PLY** and **SOG** files containing Gaussian splats, as well as **LCC** and **LCC2** project folders. It reads **SPZ** files as part of an LCC2 project.
 
 [![A 3D scan and an IFC model of the same floor shown side by side](media/design-vs-built.webp)](media/design-vs-built.mp4)
 
@@ -12,13 +14,25 @@ SplatHub is a browser-based 3D Gaussian Splatting (3DGS) viewer for construction
 
 | Task | Start here |
 | --- | --- |
-| Open an XGRIDS LCC or LCC2 scene, or prepare PLY and SOG splats | [Supported formats and upload checklist](docs/en/formats.md) |
+| Upload a 3DGS scan and share it by link | [Choose a file or folder](docs/en/formats.md) · [Watch the upload demo](media/formats.mp4) |
 | Measure distance, height or area and export XYZ points to DXF | [Measurement tools](docs/en/guide.md#4-xyz-coordinates) |
 | Overlay BIM on a scan and review possible deviations | [Alignment and construction checks](docs/en/guide.md#8-bim-and-construction-review) |
 | Compare progress between two survey dates | [Compare scans](docs/en/guide.md#14-compare-scans) |
 | Assign an issue and return to it later | [Defects and follow-up](docs/en/guide.md#13-defects) |
 | Share a saved view or open a scan at XYZ coordinates | [Camera links and URL examples](docs/en/camera-links.md) |
 | Explore NWD, RVT and IFC models and learn about the planned layer workflow | [BIM Lab](docs/en/bim-lab.md) |
+
+## Supported 3D Gaussian Splatting formats
+
+| Format | What to upload |
+| --- | --- |
+| PLY | A PLY file containing Gaussian splats |
+| SOG | A standalone SOG file |
+| SPZ | The full LCC2 project folder containing the SPZ files |
+| LCC | The XGRIDS project folder |
+| LCC2 | The export folder with all subfolders |
+
+[Scan upload checklist](docs/en/formats.md) · [Watch a 24-second PLY upload demo](media/formats.mp4) · [Fly through a scan](media/overview.mp4)
 
 ## From a colour on the model to a site decision
 
