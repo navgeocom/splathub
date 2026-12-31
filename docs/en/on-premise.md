@@ -40,7 +40,14 @@ If your team uses remote desktops or VDI, test navigation in a typical remote se
 
 ## Working with BIM
 
-The base configuration lets you add a prepared [GLB model as a BIM layer](formats.md) and align it with the scan. If you receive IFC, RVT or NWD files, confirm how your team will prepare the models before the pilot.
+The base air-gapped deployment supports prepared **GLB** layers. We are testing support for reading **NWD, RVT and IFC** files through [BIM Lab](bim-lab.md) in air-gapped environments. Adding a selected part of a model to a SplatHub scene as a separate layer is still in development.
+
+| Format | How to work with the model |
+| --- | --- |
+| [**GLB**](formats.md) | Add a prepared model as a layer in SplatHub and align it with the scan. |
+| **NWD** (Navisworks) | Explore a federated model in BIM Lab and select the discipline you need. |
+| **RVT** (Revit) | Find an element in BIM Lab and review its available parameters. |
+| **IFC** | Browse the building structure in BIM Lab and check the element properties included in the export. |
 
 Separate SplatHub tests used BIM files **up to 2.5 GB**. Upload limits in an air-gapped deployment depend on file format and configuration and may be lower. Include one of your largest project models in the pilot.
 

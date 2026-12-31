@@ -22,6 +22,8 @@ A mechanical engineer needs to check the ductwork above a second-floor corridor.
 
 Available formats depend on the module version. Selecting a branch leaves the original project unchanged.
 
-**Working with layers today.** Add a prepared GLB or use the BIM conversion options configured for your project. Align the layer with the scan and adjust its visibility in the scene.
+**Working with layers today.** Add a prepared GLB file or use the BIM upload options available for your project. Align the layer with the scan and adjust its visibility in the scene.
+
+**[Air-gapped deployments](on-premise.md).** The base configuration supports prepared GLB layers. We are testing NWD, RVT and IFC support in BIM Lab for isolated networks.
 
 [File formats](formats.md) · [BIM workflow in the user guide](guide.md)
