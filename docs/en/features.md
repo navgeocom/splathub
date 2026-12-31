@@ -72,6 +72,6 @@ Gaps in the scan can lower the match percentage. Where elements are close togeth
 - **BIM layers.** Add a GLB model. Support for IFC, RVT, NWD and NWC uploads depends on your project settings.
 - **Project files.** Drag and drop folders, resume interrupted uploads and download original files individually or as an archive with the appropriate permissions.
 - **Team access.** Group scans by site, building and floor. Assign team members and manage viewing and editing rights. Organization administrators can review storage use, error logs and email logs.
-- **Deployment options.** Use the cloud service or run SplatHub on your own servers, including in an air-gapped network. Feature availability and corporate sign-in options depend on the configuration.
+- **Deployment options.** Use the cloud service or [run SplatHub on premises in an air-gapped network](on-premise.md). Feature availability and corporate sign-in options depend on the configuration.
 
 [User guide](guide.md) · [BIM Lab](bim-lab.md)

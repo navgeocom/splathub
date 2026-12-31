@@ -20,7 +20,7 @@ Select a thumbnail or title to open the MP4. If GitHub does not display a player
 | [<img src="../../media/walk.webp" width="260" alt="Site walkthrough">](../../media/walk.mp4) | [**Site walkthrough**](../../media/walk.mp4) · 0:20<br>Use the avatar and map to navigate the building. |
 | [<img src="../../media/views.webp" width="260" alt="Saved views and camera flight">](../../media/views.mp4) | [**Saved views and camera flight**](../../media/views.mp4) · 0:31<br>Choose viewpoints and transition times for an MP4 flythrough. |
 | [<img src="../../media/statistics.webp" width="260" alt="Usage statistics">](../../media/statistics.mp4) | [**Usage statistics**](../../media/statistics.mp4) · 0:26<br>Read daily viewing activity on a chart with sample data. |
-| [<img src="../../media/air-gap.webp" width="260" alt="Air-gapped network">](../../media/air-gap.mp4) | [**Air-gapped network**](../../media/air-gap.mp4) · 0:35<br>See how teams access prepared scenes in a browser on the organization’s own network. |
+| [<img src="../../media/air-gap.webp" width="260" alt="Air-gapped network">](../../media/air-gap.mp4) | [**Air-gapped network**](../../media/air-gap.mp4) · 0:35<br>See how teams access prepared scenes in a browser on the organization’s own network. [System requirements](on-premise.md) |
 
 [GateHouse licence](../../media/GateHouse-LICENSE.txt) applies to the Autodesk sample. Available SplatHub tools depend on your configuration and permissions.
 

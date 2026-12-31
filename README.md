@@ -21,6 +21,7 @@ SplatHub opens **PLY** and **SOG** files containing Gaussian splats, as well as 
 | Assign an issue and return to it later | [Defects and follow-up](docs/en/guide.md#13-defects) |
 | Share a saved view or open a scan at XYZ coordinates | [Camera links and URL examples](docs/en/camera-links.md) |
 | Explore NWD, RVT and IFC models and learn about the planned layer workflow | [BIM Lab](docs/en/bim-lab.md) |
+| Run SplatHub on premises in an air-gapped network | [Server and workstation requirements](docs/en/on-premise.md) · [Video](media/air-gap.mp4) |
 
 ## Supported 3D Gaussian Splatting formats
 
