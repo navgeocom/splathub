@@ -27,7 +27,7 @@ SplatHub opens **PLY** and **SOG** files containing Gaussian splats, as well as 
 
 | Format | What to upload |
 | --- | --- |
-| PLY | A PLY file containing Gaussian splats |
+| PLY | One 3DGS file or all parts of one scene in the same coordinate system |
 | SOG | A standalone SOG file |
 | SPZ | The full LCC2 project folder containing the SPZ files |
 | LCC | The XGRIDS project folder |

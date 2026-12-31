@@ -4,6 +4,12 @@
 
 To show a contractor one connection or opening, share a saved view. If you already know the camera and target coordinates, include them in the URL. Both methods respect the scan's access settings.
 
+## Who can open the link?
+
+**Share** («Поделиться») gives you a link to the scan. To show a specific location, copy the link from the saved view card. Copying a link leaves access permissions unchanged.
+
+If the recipient is outside the project team, confirm that you have permission to share the scan publicly. For guest access, the owner or organization administrator can enable **Public link access** («Публичный доступ по ссылке») under **Share**. Anyone with the link can then open the scan.
+
 ## Share a saved view
 
 1. Open the scan in editing mode and frame the area of interest.
@@ -25,7 +31,8 @@ Start with the scan URL copied from SplatHub. Append two parameters to the `/vie
 
 The camera faces decreasing X and looks slightly down. Z is relative to the coordinate origin. If the floor is at Z = 12 m, use Z = 13.6 m for an eye height of 1.6 m above that floor.
 
-- Use the scan's **XYZ** tool to read coordinates. Enter X, Y, Z in metres, with Z pointing up.
+- Read both points in **XYZ**. Enter X, Y, Z in metres, with Z pointing up.
+- If XYZ has a coordinate selector, choose **View** («Вид») for both `pos` and `target`. If there is no selector and XYZ displays world coordinates, send a saved view link instead.
 - Separate values with commas and use a decimal point for fractions.
 - Choose two different points. If the URL already has query parameters, append the next one with `&`. A valid `pos` and `target` pair takes precedence over `view`.
 

@@ -61,7 +61,11 @@ Finish placing points before moving. When a tool is active, clicking the scene m
 3. In **Points** («Точки»), tick two rows to see ΔX, ΔY, ΔZ, horizontal distance and straight-line distance. Use ΔZ for elevation change.
 4. Rename the points. With edit access, choose **Save** («Сохранить»). Copy the list or select **DXF** to export.
 
-Check the reference frame before sharing coordinates. Without control point registration, values refer to the scan. After registration, verify a known point in the target coordinate system.
+Check the coordinate system before sharing points. If **XYZ** offers a coordinate selector, your choice applies to copied points and DXF exports.
+
+- **Scan** («Скан») takes the scan’s alignment and scale into account.
+- **View** («Вид») gives coordinates for [camera links](camera-links.md) and BIM model placement.
+- **World** («Мир») is available after georeferencing with ground control points (GCPs). Check a known point before sharing the coordinates.
 
 ## 5. Level and scale
 

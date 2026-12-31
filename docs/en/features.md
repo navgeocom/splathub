@@ -25,7 +25,7 @@ Check scale and alignment before taking engineering measurements. Accuracy depen
 
 | Task | Available tools |
 | --- | --- |
-| Align BIM with the scan | Run automatic alignment where enabled, match corresponding points or manually refine position, rotation and scale. |
+| Align BIM with the scan | Where enabled, automatic alignment can match a scan and a model that use different coordinate systems. Check the result in the preview before saving. For manual alignment, match pairs of points or adjust position, rotation and scale. |
 | Check installation work | Overlay BIM layers, change their color and opacity and apply shared or separate section planes. |
 | Locate an element | Hide unrelated floors, categories or systems and open element properties when the model includes this information. |
 | Compare survey dates | Align two scans automatically or manually and explore them from the same viewpoint. Drag the divider, make a shared horizontal cut and measure either side independently. |
